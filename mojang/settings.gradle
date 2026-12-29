@@ -1,0 +1,13 @@
+// Minecraft 26.x builds. They use Mojang names and a newer Loom, so they are a separate Gradle build
+// and do not touch the Yarn-based 1.21.x build in the repository root.
+pluginManagement {
+    repositories {
+        maven { name = 'Fabric'; url = 'https://maven.fabricmc.net/' }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'musheor-26'
+
+include 'v26_2', 'v26_3'
